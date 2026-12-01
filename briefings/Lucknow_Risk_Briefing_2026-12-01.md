@@ -1,6 +1,6 @@
 # Lucknow Risk — 1 December 2026
 
-**Readiness: L4, Sit tight.** Strain 64 out of 100, up from 61. Critical: essentials under strain.
+**Readiness: L4, Sit tight.** Strain 64/100, up from 61. Critical: essentials under strain.
 
 **Changed:** cooking oil turned red, about ₹196 a litre. The rupee turned fine at ₹92.30.
 
@@ -8,7 +8,7 @@
 
 **Iran:** the sea route is still closed. Fertiliser stocks are 36% above last year, so the spring harvest looks protected.
 
-**Prices ahead:** what shops pay suppliers rose 12.29% in October, twice the shop rate. Expect rises in December and January.
+**Prices ahead:** what shops pay suppliers rose 12.29% in October, twice the shop rate. Expect shop prices to rise by January.
 
 **Savings buffer:** about $470 billion genuinely free. The promised-sales figure dates from 31 October, so this is approximate.
 
